@@ -1,0 +1,335 @@
+/* Améliorations simples pour le Rotary Côte d'Ivoire */
+
+/* Variables pour les couleurs Rotary équilibrées */
+:root {
+    --rotary-blue: #2563eb;
+    --rotary-blue-light: #60a5fa;
+    --rotary-blue-dark: #1d4ed8;
+    --rotary-gold: #f59e0b;
+    --rotary-gold-light: #fbbf24;
+    --rotary-gold-dark: #d97706;
+    --neutral-50: #f8fafc;
+    --neutral-100: #f1f5f9;
+    --neutral-200: #e2e8f0;
+    --neutral-600: #475569;
+    --neutral-700: #334155;
+    --neutral-800: #1e293b;
+}
+
+/* Amélioration de l'en-tête */
+.top-bar {
+    background: linear-gradient(135deg, var(--rotary-gold), var(--rotary-gold-light)) !important;
+}
+
+.top-bar h1 {
+    color: var(--rotary-blue) !important;
+    font-weight: 700;
+}
+
+/* Amélioration de la navigation */
+.navbar-dark {
+    background: linear-gradient(135deg, var(--neutral-800), var(--rotary-blue)) !important;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link.active {
+    color: var(--rotary-gold) !important;
+}
+
+/* Amélioration des boutons */
+.btn-primary {
+    background: linear-gradient(135deg, var(--rotary-blue), var(--rotary-blue-light));
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, var(--rotary-blue-dark), var(--rotary-blue));
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.btn-secondary {
+    background: var(--rotary-gold);
+    border-color: var(--rotary-gold);
+    color: var(--rotary-blue);
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background: var(--rotary-gold-dark);
+    border-color: var(--rotary-gold-dark);
+    color: var(--rotary-blue);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Amélioration du carousel */
+.header-carousel {
+    background: linear-gradient(rgba(30, 41, 59, 0.7), rgba(37, 99, 235, 0.6)), url(../img/bg.jpg) center center no-repeat;
+    background-size: cover;
+}
+
+/* Amélioration des sections */
+.section-title {
+    color: var(--rotary-blue);
+}
+
+.section-title::before,
+.section-title::after {
+    border-color: var(--rotary-gold);
+}
+
+/* Amélioration des cartes de service */
+.service-item {
+    border-left: 4px solid var(--rotary-gold);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 400px; /* Hauteur fixe pour toutes les cartes */
+    padding: 2rem;
+    background: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.service-item:hover {
+    border-left-color: var(--rotary-blue);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.service-item .btn-square {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1.5rem;
+    background: linear-gradient(135deg, var(--rotary-blue), var(--rotary-blue-light));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2rem;
+    flex-shrink: 0; /* Empêche la réduction de taille */
+}
+
+.service-item h3 {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: var(--neutral-800);
+    font-size: 1.25rem;
+    font-weight: 600;
+    height: 3rem; /* Hauteur fixe pour les titres */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.service-item p {
+    text-align: center;
+    color: var(--neutral-600);
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    flex-grow: 1; /* Prend tout l'espace disponible */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 0.5rem;
+}
+
+.service-item a {
+    margin-top: auto;
+    text-align: center;
+    color: var(--rotary-blue);
+    font-weight: 600;
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    border: 2px solid var(--rotary-blue);
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+    display: inline-block;
+    width: 100%;
+    flex-shrink: 0; /* Empêche la réduction de taille */
+}
+
+.service-item a:hover {
+    background: var(--rotary-blue);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Amélioration des statistiques */
+.bg-primary {
+    background: linear-gradient(135deg, var(--rotary-gold), var(--rotary-gold-light)) !important;
+}
+
+.bg-secondary {
+    background: linear-gradient(135deg, var(--neutral-700), var(--neutral-800)) !important;
+}
+
+/* Amélioration du footer */
+.footer {
+    background: linear-gradient(rgba(30, 41, 59, 0.95), rgba(30, 41, 59, 0.95)), url(../img/bg-footer.jpg) center center no-repeat;
+    background-size: cover;
+}
+
+/* Amélioration des liens */
+a {
+    color: var(--rotary-blue);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--rotary-blue-dark);
+}
+
+/* Amélioration des titres */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--neutral-800);
+}
+
+/* Amélioration des boutons sociaux */
+.btn-square {
+    background-color: var(--neutral-700);
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.btn-square:hover {
+    background-color: var(--rotary-gold);
+    color: var(--neutral-800);
+    transform: translateY(-2px);
+}
+
+/* Amélioration des cartes de don */
+.donation-item {
+    transition: all 0.3s ease;
+}
+
+.donation-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Amélioration des événements */
+.event-item {
+    transition: all 0.3s ease;
+}
+
+.event-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Amélioration de l'équipe */
+.team-item {
+    transition: all 0.3s ease;
+}
+
+.team-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Amélioration des témoignages */
+.testimonial-item {
+    transition: all 0.3s ease;
+}
+
+.testimonial-item:hover {
+    transform: translateY(-2px);
+}
+
+/* Amélioration des formulaires */
+.form-control:focus {
+    border-color: var(--rotary-gold);
+    box-shadow: 0 0 0 0.2rem rgba(245, 158, 11, 0.25);
+}
+
+/* Amélioration des progress bars */
+.progress-bar {
+    background: linear-gradient(135deg, var(--rotary-gold), var(--rotary-gold-light));
+}
+
+/* Amélioration des badges */
+.badge {
+    background-color: var(--rotary-blue);
+}
+
+/* Amélioration des icônes */
+.fa-check {
+    color: var(--rotary-blue) !important;
+}
+
+/* Amélioration des étoiles */
+.fa-star {
+    color: var(--rotary-gold) !important;
+}
+
+/* Amélioration des citations */
+.fa-quote-right {
+    color: var(--rotary-gold) !important;
+}
+
+/* Amélioration des liens du footer */
+.footer .btn.btn-link:hover {
+    color: var(--rotary-gold);
+}
+
+/* Amélioration des boutons de navigation du carousel */
+.header-carousel .owl-nav .owl-prev,
+.header-carousel .owl-nav .owl-next {
+    background: var(--rotary-gold);
+    color: var(--neutral-800);
+    transition: all 0.3s ease;
+}
+
+.header-carousel .owl-nav .owl-prev:hover,
+.header-carousel .owl-nav .owl-next:hover {
+    background: var(--rotary-gold-dark);
+    color: white;
+}
+
+/* Amélioration des boutons de témoignages */
+.testimonial-carousel .owl-prev,
+.testimonial-carousel .owl-next {
+    background: var(--rotary-gold);
+    color: var(--neutral-800);
+    transition: all 0.3s ease;
+}
+
+.testimonial-carousel .owl-prev:hover,
+.testimonial-carousel .owl-next:hover {
+    background: var(--rotary-gold-dark);
+    color: white;
+}
+
+/* Amélioration du bouton play */
+.btn-play {
+    background: var(--rotary-gold);
+}
+
+.btn-play:before,
+.btn-play:after {
+    background: var(--rotary-gold);
+}
+
+/* Amélioration du spinner */
+.spinner-border.text-primary {
+    color: var(--rotary-gold) !important;
+}
+
+/* Amélioration du back to top */
+.back-to-top {
+    background: var(--rotary-gold);
+    color: var(--neutral-800);
+    transition: all 0.3s ease;
+}
+
+.back-to-top:hover {
+    background: var(--rotary-gold-dark);
+    color: white;
+    transform: translateY(-2px);
+}

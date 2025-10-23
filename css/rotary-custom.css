@@ -1,0 +1,157 @@
+/* Couleurs personnalisées pour le Rotary Côte d'Ivoire */
+
+/* Variables CSS pour les couleurs du Rotary */
+:root {
+    --rotary-blue: #0052A5;
+    --rotary-gold: #FFD700;
+    --rotary-blue-light: #1E6BB8;
+    --rotary-blue-dark: #003D7A;
+    --rotary-gold-light: #FFF176;
+    --rotary-gold-dark: #F57F17;
+}
+
+/* Remplacement des couleurs Bootstrap par les couleurs du Rotary */
+.bg-primary {
+    background-color: var(--rotary-blue) !important;
+}
+
+.text-primary {
+    color: var(--rotary-blue) !important;
+}
+
+.btn-primary {
+    background-color: var(--rotary-blue);
+    border-color: var(--rotary-blue);
+}
+
+.btn-primary:hover {
+    background-color: var(--rotary-blue-dark);
+    border-color: var(--rotary-blue-dark);
+}
+
+.bg-secondary {
+    background-color: var(--rotary-gold) !important;
+}
+
+.text-secondary {
+    color: var(--rotary-gold) !important;
+}
+
+.btn-secondary {
+    background-color: var(--rotary-gold);
+    border-color: var(--rotary-gold);
+    color: var(--rotary-blue);
+}
+
+.btn-secondary:hover {
+    background-color: var(--rotary-gold-dark);
+    border-color: var(--rotary-gold-dark);
+    color: var(--rotary-blue);
+}
+
+/* Styles spécifiques pour le Rotary */
+.rotary-header {
+    background: linear-gradient(135deg, var(--rotary-blue), var(--rotary-blue-light));
+}
+
+.rotary-accent {
+    color: var(--rotary-gold);
+}
+
+.rotary-section-title {
+    color: var(--rotary-blue);
+    border-color: var(--rotary-gold);
+}
+
+/* Navigation personnalisée */
+.navbar-dark {
+    background-color: var(--rotary-blue) !important;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link.active {
+    color: var(--rotary-gold) !important;
+}
+
+/* Boutons de don personnalisés */
+.btn-donate {
+    background-color: var(--rotary-gold);
+    color: var(--rotary-blue);
+    border: 2px solid var(--rotary-gold);
+    font-weight: bold;
+}
+
+.btn-donate:hover {
+    background-color: var(--rotary-blue);
+    color: var(--rotary-gold);
+    border-color: var(--rotary-blue);
+}
+
+/* Cartes de service avec couleurs Rotary */
+.service-item {
+    border-left: 4px solid var(--rotary-gold);
+}
+
+.service-item:hover {
+    border-left-color: var(--rotary-blue);
+}
+
+/* Statistiques avec couleurs Rotary */
+.stats-primary {
+    background-color: var(--rotary-blue);
+    color: white;
+}
+
+.stats-secondary {
+    background-color: var(--rotary-gold);
+    color: var(--rotary-blue);
+}
+
+/* Footer avec couleurs Rotary */
+.footer {
+    background: linear-gradient(rgba(0, 82, 165, .95), rgba(0, 82, 165, .95)), url(../img/bg-footer.jpg) center center no-repeat;
+    background-size: cover;
+}
+
+/* Carousel avec couleurs Rotary */
+.header-carousel {
+    background: linear-gradient(rgba(0, 82, 165, .8), rgba(0, 82, 165, .8)), url(../img/bg.jpg) center center no-repeat;
+    background-size: cover;
+}
+
+/* Formulaires avec couleurs Rotary */
+.form-control:focus {
+    border-color: var(--rotary-gold);
+    box-shadow: 0 0 0 0.2rem rgba(255, 215, 0, 0.25);
+}
+
+/* Liens avec couleurs Rotary */
+a {
+    color: var(--rotary-blue);
+}
+
+a:hover {
+    color: var(--rotary-blue-dark);
+}
+
+/* Titres avec couleurs Rotary */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--rotary-blue);
+}
+
+/* Section titles avec style Rotary */
+.section-title::before,
+.section-title::after {
+    border-color: var(--rotary-gold);
+}
+
+/* Boutons sociaux avec couleurs Rotary */
+.btn-square {
+    background-color: var(--rotary-blue);
+    color: white;
+}
+
+.btn-square:hover {
+    background-color: var(--rotary-gold);
+    color: var(--rotary-blue);
+}
